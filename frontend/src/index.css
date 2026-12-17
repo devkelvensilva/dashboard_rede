@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-slate-950 text-slate-200 antialiased; }
+}
+@layer components {
+  .btn { @apply inline-flex items-center gap-1.5 rounded-md border border-slate-700 bg-slate-800 px-3 py-1.5 text-sm hover:bg-slate-700 disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-primary { @apply border-sky-600 bg-sky-600 text-white hover:bg-sky-500; }
+  .btn-danger { @apply border-red-700 bg-red-700/80 text-white hover:bg-red-600; }
+  .input { @apply w-full rounded-md border border-slate-700 bg-slate-900 px-3 py-1.5 text-sm placeholder-slate-500 focus:border-sky-500 focus:outline-none; }
+  .label { @apply mb-1 block text-xs font-medium uppercase tracking-wide text-slate-400; }
+}
+.react-grid-item.react-grid-placeholder { background: #38bdf8 !important; opacity: .15 !important; border-radius: 8px; }
